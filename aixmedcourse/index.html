@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AIxMED Course – AI in Medical Imaging</title>
-    <meta name="description" content="AI in Medical Imaging courses by Ahmad Mustapha, doctoral researcher at AUB. Choose the AIxMed26 weekly Summer Saturdays series or the AIxMed26 Intensive bootcamp, available both online and in person.">
+    <title>AIxMED – AI in Medical Imaging for Engineers</title>
+    <meta name="description" content="AIxMED: a hands-on, live online bootcamp in AI for medical imaging, built for engineers. 3rd cohort runs January 4–15, 2027, weekdays 6–9 PM Beirut time. $49, with a completion certificate.">
     <meta name="author" content="Ahmad Mustapha">
     <link rel="canonical" href="https://mustaphaxai.com/aixmedcourse">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mustaphaxai.com/aixmedcourse">
-    <meta property="og:title" content="AIxMED Course – AI in Medical Imaging">
-    <meta property="og:description" content="A deep-dive into AI for medical imaging, covering the full stack: from the ML cycle, SVMs, and neural networks to CNNs, Transformers, medical image modalities, and hands-on sessions with BioMedCLIP, RAD DINO, UNet, and state-of-the-art generative models. Available as the AIxMed26 weekly series or the AIxMed26 Intensive bootcamp, both online and in person.">
+    <meta property="og:title" content="AIxMED – AI in Medical Imaging for Engineers">
+    <meta property="og:description" content="Ten live sessions taking engineers from classical ML to UNets, Transformers, BioMedCLIP and RAD-DINO on real medical images. 3rd cohort: January 4–15, 2027, online, $49.">
     <meta property="og:image" content="https://mustaphaxai.com/resources/social.png">
     <link rel="icon" type="image/png" href="../resources/favicon.png">
 
@@ -21,6 +21,7 @@
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18206577205"></script>
     <script>
+        document.documentElement.classList.add('js');
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
@@ -54,14 +55,6 @@
         gtag('config', 'AW-18206577205');
         gtag('config', 'G-1V19MVCNMW', gaConfig);
     </script>
-    <!-- Event snippet for Page view conversion page -->
-    <script>
-        gtag('event', 'conversion', {
-            'send_to': 'AW-18206577205/UoMFCLLl57ccELWkyelD',
-            'value': 1.0,
-            'currency': 'USD'
-        });
-    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,9 +63,9 @@
 
     <style>
         :root {
-            --teal:        #0d9488;
-            --teal-dark:   #0f766e;
-            --teal-light:  #ccfbf1;
+            --teal:        #4f46e5;
+            --teal-dark:   #4338ca;
+            --teal-light:  #eef2ff;
             --navy:        #0f172a;
             --navy-mid:    #1e293b;
             --slate:       #475569;
@@ -80,7 +73,7 @@
             --surface:     #f8fafc;
             --border:      #e2e8f0;
             --white:       #ffffff;
-            --gradient:    linear-gradient(135deg, #0d9488 0%, #0ea5e9 100%);
+            --gradient:    linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
             --shadow-sm:   0 1px 3px rgb(0 0 0 / 0.08);
             --shadow-md:   0 4px 12px rgb(0 0 0 / 0.10);
             --shadow-lg:   0 10px 24px rgb(0 0 0 / 0.12);
@@ -136,6 +129,8 @@
             border: 1px solid var(--border); border-radius: 0.4rem;
             cursor: pointer; outline: none; max-width: 50vw;
         }
+        .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+        .course-select { color: var(--slate); border-color: transparent; background: transparent; }
         .course-select:hover { border-color: var(--slate-light); }
         .course-select:focus { border-color: var(--teal); }
         @media (max-width: 520px) {
@@ -148,8 +143,8 @@
         .tab-panel.active { display: block; }
 
         /* ── Reveal animation ── */
-        .reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 0.6s ease, transform 0.6s ease; }
-        .reveal.show { opacity: 1; transform: translateY(0); }
+        .js .reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .js .reveal.show { opacity: 1; transform: translateY(0); }
 
         /* ── Hero ── */
         .hero {
@@ -649,6 +644,109 @@
     @media (prefers-reduced-motion: reduce) {
         #panel-aixmed26cohort3 .climb-bar { transition:none; }
     }
+    /* ── 3rd cohort: redesigned sections ── */
+    #panel-aixmed26cohort3 .hero { padding:6.5rem 0 4rem; }
+    #panel-aixmed26cohort3 .hero-grid { max-width:none; display:grid; grid-template-columns:1.1fr 0.9fr; gap:3rem; align-items:center; text-align:left; }
+    #panel-aixmed26cohort3 .hero .pill .dot { width:0.5rem; height:0.5rem; border-radius:50%; background:var(--green); box-shadow:0 0 0 3px rgba(22,163,74,0.18); }
+    #panel-aixmed26cohort3 .hero h1 { margin:1rem 0; }
+    #panel-aixmed26cohort3 .hero p.sub { margin:0 0 1.4rem; max-width:36rem; }
+    #panel-aixmed26cohort3 .facts { list-style:none; display:flex; flex-wrap:wrap; gap:0.5rem 1.2rem; margin:0 0 1.8rem; color:var(--ink); font-weight:600; font-size:0.95rem; }
+    #panel-aixmed26cohort3 .facts li { display:inline-flex; align-items:center; gap:0.45rem; }
+    #panel-aixmed26cohort3 .facts i { color:var(--brand); }
+    #panel-aixmed26cohort3 .hero-cta { justify-content:flex-start; }
+    #panel-aixmed26cohort3 .btn-ghost { background:#fff; color:var(--ink); border-color:var(--border); }
+    #panel-aixmed26cohort3 .btn-ghost:hover { border-color:var(--brand); color:var(--brand); }
+    #panel-aixmed26cohort3 .btn:focus-visible, #panel-aixmed26cohort3 a:focus-visible, #panel-aixmed26cohort3 summary:focus-visible { outline:3px solid var(--brand); outline-offset:3px; }
+    #panel-aixmed26cohort3 .c3-visual { margin:0; }
+    #panel-aixmed26cohort3 .viz-card { background:#0b0f19; border-radius:18px; overflow:hidden; box-shadow:var(--shadow-lg); border:1px solid #1f2937; }
+    #panel-aixmed26cohort3 .viz-bar { display:flex; align-items:center; gap:0.4rem; padding:0.65rem 0.9rem; background:#111827; border-bottom:1px solid #1f2937; }
+    #panel-aixmed26cohort3 .viz-bar span { width:0.6rem; height:0.6rem; border-radius:50%; background:#374151; }
+    #panel-aixmed26cohort3 .viz-bar em { margin-left:0.5rem; font-style:normal; font-family:ui-monospace,monospace; font-size:0.78rem; color:#9ca3af; }
+    #panel-aixmed26cohort3 .viz-body { display:grid; grid-template-columns:1fr; }
+    #panel-aixmed26cohort3 .viz-scan { display:block; width:100%; height:auto; max-height:300px; }
+    #panel-aixmed26cohort3 .viz-code { margin:0; padding:0.9rem 1rem; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.8rem; line-height:1.6; color:#d1d5db; background:#111827; border-top:1px solid #1f2937; white-space:pre; overflow-x:auto; }
+    #panel-aixmed26cohort3 .viz-code b { color:#a5b4fc; font-weight:600; }
+    #panel-aixmed26cohort3 .c3-visual figcaption { margin-top:0.6rem; font-size:0.8rem; color:var(--muted); text-align:center; }
+
+    #panel-aixmed26cohort3 .stages { list-style:none; max-width:880px; margin:0 auto; display:grid; gap:0.75rem; }
+    #panel-aixmed26cohort3 .stage { display:grid; grid-template-columns:3rem 1fr 15rem; gap:1.2rem; align-items:center; background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:1.1rem 1.3rem; box-shadow:var(--shadow); }
+    #panel-aixmed26cohort3 .stage-n { font-family:'Poppins',sans-serif; font-weight:700; font-size:1.05rem; color:var(--brand); background:var(--brand-l); width:2.8rem; height:2.8rem; border-radius:10px; display:grid; place-items:center; }
+    #panel-aixmed26cohort3 .stage h3 { font-size:1.05rem; margin-bottom:0.2rem; }
+    #panel-aixmed26cohort3 .stage p { font-size:0.93rem; }
+    #panel-aixmed26cohort3 .stage-build { font-size:0.9rem; color:var(--ink); font-weight:600; border-left:3px solid var(--brand-l); padding-left:0.9rem; }
+    #panel-aixmed26cohort3 .build-l { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--brand); margin-bottom:0.15rem; }
+    #panel-aixmed26cohort3 .stage--cap { background:var(--brand-l); border-color:#c7d2fe; }
+    #panel-aixmed26cohort3 .stage--cap .stage-n { background:var(--brand); color:#fff; }
+    #panel-aixmed26cohort3 .stage--cap .stage-build { font-weight:500; border-left-color:#c7d2fe; }
+
+    #panel-aixmed26cohort3 .stats { margin-bottom:0; }
+    #panel-aixmed26cohort3 .stat { text-align:left; padding:1.4rem 1.3rem; }
+    #panel-aixmed26cohort3 .stat .l { margin:0 0 0.4rem; font-size:0.75rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; }
+    #panel-aixmed26cohort3 .stat .n { font-size:1.9rem; }
+    #panel-aixmed26cohort3 .stat .d { margin-top:0.45rem; font-size:0.88rem; color:var(--body); }
+    #panel-aixmed26cohort3 .localtime { display:block; color:var(--brand); font-weight:600; margin-top:0.2rem; }
+    #panel-aixmed26cohort3 .localtime:empty { display:none; }
+
+    #panel-aixmed26cohort3 .fit { display:grid; grid-template-columns:1.4fr 1fr; gap:1.3rem; max-width:920px; margin:0 auto; }
+    #panel-aixmed26cohort3 .fit-col { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:1.6rem; box-shadow:var(--shadow); }
+    #panel-aixmed26cohort3 .fit-col h3 { font-size:1.05rem; margin-bottom:0.9rem; }
+    #panel-aixmed26cohort3 .fit ul, #panel-aixmed26cohort3 .incl { list-style:none; display:grid; gap:0.65rem; }
+    #panel-aixmed26cohort3 .fit li, #panel-aixmed26cohort3 .incl li { position:relative; padding-left:1.7rem; font-size:0.95rem; }
+    #panel-aixmed26cohort3 .fit li::before, #panel-aixmed26cohort3 .incl li::before { content:"✓"; position:absolute; left:0; top:0; font-weight:800; color:var(--green); }
+    #panel-aixmed26cohort3 .fit-no { background:var(--alt); }
+    #panel-aixmed26cohort3 .fit-no li::before { content:"✕"; color:#b91c1c; }
+
+    #panel-aixmed26cohort3 .inst .links a { width:auto; height:auto; padding:0.45rem 0.8rem; display:inline-flex; gap:0.4rem; font-size:0.88rem; font-weight:600; }
+
+    #panel-aixmed26cohort3 .testi-grid { display:block; columns:3 300px; column-gap:1.3rem; max-width:1040px; }
+    #panel-aixmed26cohort3 .testi-grid .testi-card { max-width:none; break-inside:avoid; margin:0 0 1.3rem; }
+    #panel-aixmed26cohort3 .testi-card:hover { transform:none; box-shadow:var(--shadow); border-color:var(--border); }
+    #panel-aixmed26cohort3 .testi-text { font-style:normal; font-size:1rem; color:var(--ink); line-height:1.65; }
+    #panel-aixmed26cohort3 .testi-text::before { content:"“"; display:block; font-family:'Poppins',sans-serif; font-size:2.4rem; line-height:1; color:var(--brand); height:1.2rem; }
+
+    #panel-aixmed26cohort3 .reg-split { max-width:900px; margin:0 auto; display:grid; grid-template-columns:1fr 1.15fr; gap:2.2rem; padding:2.2rem; }
+    #panel-aixmed26cohort3 .reg-info { border-right:1px solid var(--border); padding-right:2.2rem; }
+    #panel-aixmed26cohort3 .reg-split .reg-price { text-align:left; padding-bottom:1.2rem; margin-bottom:1.2rem; }
+    #panel-aixmed26cohort3 .reg-info h3 { font-size:1rem; margin-bottom:0.8rem; }
+    #panel-aixmed26cohort3 .field small { display:block; margin-top:0.3rem; font-size:0.8rem; color:var(--muted); }
+    #panel-aixmed26cohort3 .field .opt { font-weight:400; color:var(--muted); }
+    #panel-aixmed26cohort3 .form-card input[aria-invalid=true] { border-color:#dc2626; }
+
+    #panel-aixmed26cohort3 .faq-item summary::after { content:"+"; font-family:'Poppins',sans-serif; font-size:1.3rem; font-weight:600; line-height:1; }
+    #panel-aixmed26cohort3 .faq-item[open] summary::after { transform:rotate(45deg); }
+    #panel-aixmed26cohort3 .final-cta { max-width:760px; margin:3rem auto 0; text-align:center; background:var(--ink); color:#cbd5e1; border-radius:18px; padding:2.4rem 1.5rem; }
+    #panel-aixmed26cohort3 .final-cta h2 { color:#fff; font-size:clamp(1.5rem,3.5vw,2rem); margin-bottom:0.5rem; }
+    #panel-aixmed26cohort3 .final-cta p { margin-bottom:1.4rem; }
+
+    #panel-aixmed26cohort3 .sticky-cta { display:none; }
+    @media (max-width:900px) {
+        #panel-aixmed26cohort3 .hero-grid { grid-template-columns:1fr; gap:2.2rem; }
+        #panel-aixmed26cohort3 .stage { grid-template-columns:2.8rem 1fr; }
+        #panel-aixmed26cohort3 .stage-build { grid-column:2; }
+        #panel-aixmed26cohort3 .fit { grid-template-columns:1fr; }
+        #panel-aixmed26cohort3 .reg-split { grid-template-columns:1fr; padding:1.6rem; }
+        #panel-aixmed26cohort3 .reg-info { border-right:0; padding-right:0; border-bottom:1px solid var(--border); padding-bottom:1.4rem; }
+    }
+    @media (max-width:760px) {
+        #panel-aixmed26cohort3 .sticky-cta { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:60; align-items:center; justify-content:space-between; gap:1rem; padding:0.7rem 1rem calc(0.7rem + env(safe-area-inset-bottom)); background:#fff; border-top:1px solid var(--border); box-shadow:0 -6px 20px rgba(15,23,42,0.08); font-size:0.9rem; color:var(--ink); transform:translateY(110%); transition:transform 0.25s ease; }
+        #panel-aixmed26cohort3 .sticky-cta.on { transform:none; }
+        #panel-aixmed26cohort3 .sticky-cta .btn { padding:0.6rem 1.1rem; font-size:0.9rem; }
+        #panel-aixmed26cohort3 { padding-bottom:4.5rem; }
+    }
+    @media (max-width:520px) {
+        #panel-aixmed26cohort3 .stage { grid-template-columns:2.4rem 1fr; gap:0.7rem 0.9rem; align-items:start; }
+        #panel-aixmed26cohort3 .stage-n { width:2.4rem; height:2.4rem; font-size:0.95rem; }
+        #panel-aixmed26cohort3 .stage-build { grid-column:1 / -1; }
+        #panel-aixmed26cohort3 .hero { padding:5.5rem 0 3rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .reveal, .js .reveal { opacity:1 !important; transform:none !important; transition:none !important; }
+        #panel-aixmed26cohort3 .sticky-cta { transition:none; }
+    }
+    html { scroll-padding-top: 4.5rem; }
+    /* banner on past-cohort panels */
+    .past-banner { background:#fef3c7; border-bottom:1px solid #fde68a; color:#78350f; text-align:center; padding:0.75rem 1rem; font-size:0.95rem; }
+    .past-banner a { color:#78350f; font-weight:700; text-decoration:underline; margin-left:0.4rem; }
     </style>
 </head>
 <body>
@@ -657,10 +755,13 @@
     <div class="nav-inner">
         <a class="nav-brand" href="/aixmedcourse">AIx<span>MED</span></a>
         <div class="nav-right">
-            <select class="course-select" id="course-select" aria-label="Course history" title="Course history">
-                <option value="aixmed26cohort3" selected>AIxMed2027 · 3rd Cohort</option>
-                <option value="aixmed26intensive">AIxMed26Intensive</option>
-                <option value="aixmed26">AIxMed26</option>
+            <label class="sr-only" for="course-select">Switch cohort</label>
+            <select class="course-select" id="course-select" title="Switch to a past cohort">
+                <option value="aixmed26cohort3" selected>3rd cohort · Jan 2027</option>
+                <optgroup label="Past cohorts">
+                    <option value="aixmed26intensive">2nd cohort · Intensive (ended)</option>
+                    <option value="aixmed26">1st cohort · Summer series (ended)</option>
+                </optgroup>
             </select>
             <a class="nav-back" href="https://mustaphaxai.com">
                 <i class="fas fa-arrow-left"></i> <span class="nav-back-text">Back to Portfolio</span>
@@ -678,13 +779,48 @@
 <section class="hero">
     <div class="container">
         <div class="hero-grid">
-            <div class="reveal">
+            <div class="hero-copy reveal">
+                <span class="pill"><span class="dot"></span> 3rd cohort · starts January 4, 2027</span>
                 <h1>AI in Medical Imaging, <span class="accent">for engineers</span></h1>
-                <p class="sub">A hands-on, live online AI bootcamp applied to medical imaging, taking you from the fundamentals to building real models in just two weeks.</p>
+                <p class="sub">A hands-on, live online bootcamp that takes you from your first classifier to training segmentation and vision–language models on real medical images, in two weeks.</p>
+                <ul class="facts" aria-label="Key facts">
+                    <li><i class="fas fa-calendar-days" aria-hidden="true"></i> Jan 4–15, 2027</li>
+                    <li><i class="fas fa-clock" aria-hidden="true"></i> Weekdays, 6–9 PM Beirut</li>
+                    <li><i class="fas fa-video" aria-hidden="true"></i> Live online</li>
+                    <li><i class="fas fa-certificate" aria-hidden="true"></i> Certificate</li>
+                </ul>
                 <div class="hero-cta">
-                    <a href="#c3-register" class="btn btn-primary">Register now</a>
+                    <a href="#c3-register" class="btn btn-primary">Reserve your seat · $49</a>
+                    <a href="#curriculum" class="btn btn-ghost">See the curriculum</a>
                 </div>
             </div>
+            <figure class="c3-visual reveal" aria-label="Illustration of a segmentation exercise from the course">
+                <div class="viz-card">
+                    <div class="viz-bar"><span></span><span></span><span></span><em>segmentation.ipynb</em></div>
+                    <div class="viz-body">
+                        <svg class="viz-scan" viewBox="0 0 200 200" role="img" aria-label="Stylised CT slice with a predicted organ mask">
+                            <defs>
+                                <radialGradient id="c3body" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#4b5563"/><stop offset="100%" stop-color="#1f2937"/></radialGradient>
+                            </defs>
+                            <rect width="200" height="200" fill="#0b0f19"/>
+                            <ellipse cx="100" cy="104" rx="82" ry="66" fill="url(#c3body)"/>
+                            <ellipse cx="100" cy="104" rx="76" ry="60" fill="none" stroke="#9ca3af" stroke-width="3" opacity=".55"/>
+                            <ellipse cx="100" cy="150" rx="11" ry="9" fill="#e5e7eb"/>
+                            <ellipse cx="100" cy="150" rx="5" ry="4" fill="#374151"/>
+                            <ellipse cx="62" cy="96" rx="30" ry="26" fill="#6b7280"/>
+                            <ellipse cx="140" cy="110" rx="15" ry="20" fill="#6b7280"/>
+                            <ellipse cx="122" cy="80" rx="14" ry="10" fill="#4b5563"/>
+                            <path d="M38 92 C40 70 70 64 88 78 C96 86 92 112 78 120 C60 128 36 114 38 92 Z" fill="#6366f1" fill-opacity=".55" stroke="#a5b4fc" stroke-width="2"/>
+                            <text x="10" y="190" fill="#a5b4fc" font-family="monospace" font-size="10">pred: liver · Dice 0.91</text>
+                        </svg>
+<pre class="viz-code" aria-hidden="true"><b>model</b> = UNet(in_ch=1, out_ch=2)
+<b>for</b> x, y <b>in</b> loader:
+    loss = dice(model(x), y)
+    loss.backward(); opt.step()</pre>
+                    </div>
+                </div>
+                <figcaption>Illustration of the kind of segmentation model you build in stage 4.</figcaption>
+            </figure>
         </div>
     </div>
 </section>
@@ -694,21 +830,51 @@
     <div class="container">
         <div class="sec-head reveal">
             <span class="pill"><i class="fas fa-graduation-cap"></i> Curriculum</span>
-            <h2>From zero to hero</h2>
-            <p>Seven stages that build on each other, from your first classifier to the models behind today's medical AI, capped by a capstone project.</p>
+            <h2>Seven hands-on stages</h2>
+            <p>Every stage builds on the last, from classical ML to the foundation models behind today's medical AI. You write code in every session.</p>
         </div>
-        <div class="climb reveal">
-            <div class="climb-chart">
-                <div class="climb-col"><div class="climb-barwrap"><div class="climb-bar" style="--h:40%"><span class="climb-name">SVM</span></div></div><div class="climb-num">01</div></div>
-                <div class="climb-col"><div class="climb-barwrap"><div class="climb-bar" style="--h:50%"><span class="climb-name">Neural Networks</span></div></div><div class="climb-num">02</div></div>
-                <div class="climb-col"><div class="climb-barwrap"><div class="climb-bar" style="--h:60%"><span class="climb-name">CNNs</span></div></div><div class="climb-num">03</div></div>
-                <div class="climb-col"><div class="climb-barwrap"><div class="climb-bar" style="--h:70%"><span class="climb-name">UNets</span></div></div><div class="climb-num">04</div></div>
-                <div class="climb-col"><div class="climb-barwrap"><div class="climb-bar" style="--h:80%"><span class="climb-name">Transformers</span></div></div><div class="climb-num">05</div></div>
-                <div class="climb-col"><div class="climb-barwrap"><div class="climb-bar" style="--h:90%"><span class="climb-name">Vision–Language Alignment</span></div></div><div class="climb-num">06</div></div>
-                <div class="climb-col climb-col--hero"><div class="climb-barwrap"><div class="climb-bar" style="--h:100%"><span class="climb-name">Self-Supervised Learning</span></div></div><div class="climb-num">07</div></div>
-            </div>
-        </div>
-        <p class="climb-note reveal">Plus many more topics, and a capstone project where you apply the full pipeline to a real medical imaging problem.</p>
+        <ol class="stages">
+            <li class="stage reveal">
+                <span class="stage-n">01</span>
+                <div class="stage-main"><h3>Classical ML &amp; SVMs</h3><p>The full machine learning cycle: framing a problem, preparing data, training, evaluating and iterating.</p></div>
+                <div class="stage-build"><span class="build-l">You build</span>A classifier on real data with scikit-learn</div>
+            </li>
+            <li class="stage reveal">
+                <span class="stage-n">02</span>
+                <div class="stage-main"><h3>Neural networks</h3><p>Perceptrons, backpropagation, activations and training dynamics, from the ground up.</p></div>
+                <div class="stage-build"><span class="build-l">You build</span>Your first network in PyTorch</div>
+            </li>
+            <li class="stage reveal">
+                <span class="stage-n">03</span>
+                <div class="stage-main"><h3>CNNs &amp; medical images</h3><p>Convolutional networks, and how X-ray, CT, MRI and ultrasound data differ and are preprocessed.</p></div>
+                <div class="stage-build"><span class="build-l">You build</span>An image classifier on DICOM and NIfTI scans</div>
+            </li>
+            <li class="stage reveal">
+                <span class="stage-n">04</span>
+                <div class="stage-main"><h3>UNets &amp; segmentation</h3><p>Encoder–decoder architectures, the standard for outlining organs and lesions.</p></div>
+                <div class="stage-build"><span class="build-l">You build</span>A UNet that segments structures in scans</div>
+            </li>
+            <li class="stage reveal">
+                <span class="stage-n">05</span>
+                <div class="stage-main"><h3>Transformers</h3><p>Attention and Vision Transformers, and why global context matters in imaging.</p></div>
+                <div class="stage-build"><span class="build-l">You build</span>A Vision Transformer with Hugging Face</div>
+            </li>
+            <li class="stage reveal">
+                <span class="stage-n">06</span>
+                <div class="stage-main"><h3>Vision–language alignment</h3><p>Models trained on image–text pairs that classify images from a written description.</p></div>
+                <div class="stage-build"><span class="build-l">You build</span>Zero-shot classification with BioMedCLIP</div>
+            </li>
+            <li class="stage reveal">
+                <span class="stage-n">07</span>
+                <div class="stage-main"><h3>Self-supervised learning</h3><p>Learning from unlabeled scans, the way modern medical foundation models are trained.</p></div>
+                <div class="stage-build"><span class="build-l">You build</span>A model on RAD-DINO features</div>
+            </li>
+            <li class="stage stage--cap reveal">
+                <span class="stage-n" aria-hidden="true">★</span>
+                <div class="stage-main"><h3>Capstone project</h3><p>Apply the full pipeline to a real medical imaging problem, from data to a working model.</p></div>
+                <div class="stage-build"><span class="build-l">Tools</span>NumPy · Pandas · scikit-learn · PyTorch · Hugging Face · NiBabel · pydicom</div>
+            </li>
+        </ol>
     </div>
 </section>
 
@@ -717,17 +883,13 @@
     <div class="container">
         <div class="sec-head reveal">
             <span class="pill"><i class="fas fa-calendar-alt"></i> Schedule</span>
-            <p>A focused, intensive format designed to fit into a two-week sprint.</p>
+            <h2>Two weeks, ten live sessions</h2>
         </div>
         <div class="stats">
-            <div class="stat reveal"><div class="n">10</div><div class="l">Days</div></div>
-            <div class="stat reveal"><div class="n">3 hrs</div><div class="l">6 to 9 PM daily (Beirut time)</div></div>
-            <div class="stat reveal"><div class="n">Mon–Fri</div><div class="l">Every weekday</div></div>
-            <div class="stat reveal"><div class="n">30 hrs</div><div class="l">Total</div></div>
-        </div>
-        <div class="logi">
-            <div class="logi-card reveal"><div class="n">Jan 4 to Jan 15</div><div class="l">2027</div></div>
-            <div class="logi-card reveal"><div class="n">Online</div><div class="l">Live sessions, join from anywhere</div></div>
+            <div class="stat reveal"><div class="l">Dates</div><div class="n">Jan 4–15</div><div class="d">2027 · Monday to Friday</div></div>
+            <div class="stat reveal"><div class="l">Time</div><div class="n">6–9 PM</div><div class="d">Beirut time (16:00–19:00 UTC)<span class="localtime" id="c3-localtime"></span></div></div>
+            <div class="stat reveal"><div class="l">Total</div><div class="n">30 hrs</div><div class="d">10 sessions of 3 hours</div></div>
+            <div class="stat reveal"><div class="l">Format</div><div class="n">Online</div><div class="d">Live, join from anywhere</div></div>
         </div>
     </div>
 </section>
@@ -735,55 +897,33 @@
 <!-- Who -->
 <section id="who">
     <div class="container">
-        <div class="who">
-            <div class="reveal">
-                <span class="pill"><i class="fas fa-user-gear"></i> Who it's for</span>
-                <h2 style="margin-top:0.8rem;">Built for engineers</h2>
-                <p>AIxMED is designed specifically for engineers with hands-on Python coding experience. It's a fast, practical path into medical AI for people who can already build.</p>
+        <div class="sec-head reveal">
+            <span class="pill"><i class="fas fa-user-gear"></i> Who it's for</span>
+            <h2>Built for engineers who can already code</h2>
+        </div>
+        <div class="fit reveal">
+            <div class="fit-col fit-yes">
+                <h3>A good fit if you…</h3>
+                <ul>
+                    <li>are comfortable in Python: variables, functions, loops and libraries</li>
+                    <li>are an engineer of any kind: software, biomedical, electrical, mechanical, civil…</li>
+                    <li>want to build and train models yourself, not just use them</li>
+                    <li>have no machine learning background yet; we start from the fundamentals</li>
+                </ul>
+            </div>
+            <div class="fit-col fit-no">
+                <h3>Not the right fit if you…</h3>
+                <ul>
+                    <li>have never programmed in Python; this is not a beginner programming course</li>
+                    <li>want a no-code overview of AI in healthcare</li>
+                </ul>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Pricing / Register -->
-<section id="pricing" class="alt">
-    <div class="container">
-        <div class="sec-head reveal">
-            <span class="pill"><i class="fas fa-ticket"></i> Register</span>
-            <h2>Reserve your seat</h2>
-        </div>
-        <div class="form-card reg-single reveal" id="c3-register">
-                <div class="reg-price">
-                    <span class="amt">$49</span>
-                    <span class="note">Payment instructions sent after you register.</span>
-                </div>
-                <form id="reg-form-cohort3">
-                    <input type="hidden" name="access_key" value="942bafcd-74c6-4652-9dc7-6d7dfec4245d">
-                    <input type="hidden" name="subject" value="New AIxMED Registration · 3rd Cohort (Online, Jan 2027)">
-                    <input type="hidden" name="from_name" value="AIxMED Course Registration">
-                    <input type="hidden" name="Course" value="AIxMed2027 · 3rd Cohort · Online · Jan 2027">
-                    <input type="hidden" name="Referred by" id="c3-ref" value="Direct (no referral link)">
-                    <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" aria-hidden="true">
-                    <div class="frow">
-                        <div class="field"><label>First name</label><input type="text" name="first_name" placeholder="First name" required></div>
-                        <div class="field"><label>Last name</label><input type="text" name="last_name" placeholder="Last name" required></div>
-                    </div>
-                    <div class="field"><label>Email address</label><input type="email" name="email" placeholder="you@example.com" required></div>
-                    <div class="field"><label>Phone number</label><input type="tel" name="phone" placeholder="+961 70 123 456" required></div>
-                    <button type="submit" class="btn btn-primary">Reserve my seat</button>
-                    <div class="reg-msg"></div>
-                    <div class="whats">
-                        <span>Questions?</span>
-                        <a href="https://wa.me/96171177395" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +961 71 177 395</a>
-                        <a href="mailto:head@mustaphaxai.com"><i class="fas fa-envelope"></i> head@mustaphaxai.com</a>
-                    </div>
-                </form>
-        </div>
-    </div>
-</section>
-
 <!-- Instructor -->
-<section id="instructor">
+<section id="instructor" class="alt">
     <div class="container">
         <div class="sec-head reveal">
             <span class="pill"><i class="fas fa-chalkboard-user"></i> Instructor</span>
@@ -796,11 +936,9 @@
                 <div class="role">Doctoral Researcher · American University of Beirut</div>
                 <p>Ahmad is a doctoral researcher specializing in AI for medical imaging, focused on self-supervised deep learning, representation learning, and bias in medical AI. His mission is to make cutting-edge medical AI accessible to engineers, researchers, and clinicians.</p>
                 <div class="links">
-                    <a href="https://scholar.google.com/citations?user=Z4uwRzcAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-                    <a href="https://www.linkedin.com/in/ahmad-mustapha-ml" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/AhmadM-DL" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="mailto:head@mustaphaxai.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                    <a href="https://wa.me/96171177395" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://scholar.google.com/citations?user=Z4uwRzcAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i> Scholar</a>
+                    <a href="https://www.linkedin.com/in/ahmad-mustapha-ml" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                    <a href="https://github.com/AhmadM-DL" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i> GitHub</a>
                 </div>
             </div>
         </div>
@@ -808,7 +946,7 @@
 </section>
 
 <!-- Testimonials -->
-<section id="testimonials" class="alt">
+<section id="testimonials">
     <div class="container">
         <div class="sec-head reveal">
             <span class="pill"><i class="fas fa-comment-dots"></i> Testimonials</span>
@@ -816,62 +954,74 @@
             <p>Feedback from participants of the first and second AIxMED cohorts.</p>
         </div>
         <div class="testi-grid reveal">
-            <div class="testi-card">
-                <div class="testi-icon"><i class="fas fa-quote-left"></i></div>
-                <p class="testi-text">Thank you for providing us with such a valuable learning opportunity. I’m truly grateful for your time, effort, and guidance throughout the bootcamp, and for sharing your knowledge with us. It was a meaningful experience, and I sincerely appreciate the opportunity.</p>
-                <div class="testi-author">
-                    <div class="testi-avatar">Z</div>
-                    <div>
-                        <div class="testi-name">Zaynab</div>
-                        <div class="testi-role">Second Cohort Participant</div>
-                    </div>
+            <figure class="testi-card">
+                <blockquote class="testi-text">This bootcamp helped me learn more about AI in medical imaging and made me even more interested in this field. It also motivated me to continue learning and developing my skills.</blockquote>
+                <figcaption class="testi-author"><div class="testi-avatar">A</div><div><div class="testi-name">Aseel</div><div class="testi-role">2nd cohort participant</div></div></figcaption>
+            </figure>
+            <figure class="testi-card">
+                <blockquote class="testi-text">Thank you for providing us with such a valuable learning opportunity. I’m truly grateful for your time, effort, and guidance throughout the bootcamp, and for sharing your knowledge with us.</blockquote>
+                <figcaption class="testi-author"><div class="testi-avatar">Z</div><div><div class="testi-name">Zaynab</div><div class="testi-role">2nd cohort participant</div></div></figcaption>
+            </figure>
+            <figure class="testi-card">
+                <blockquote class="testi-text">We truly learned a lot throughout the sessions, and we really appreciate the time, guidance, and effort you put into making the series such a valuable experience for us.</blockquote>
+                <figcaption class="testi-author"><div class="testi-avatar">A</div><div><div class="testi-name">Abeer</div><div class="testi-role">1st cohort participant</div></div></figcaption>
+            </figure>
+            <figure class="testi-card">
+                <blockquote class="testi-text">I truly learned a lot from this course and really appreciate the effort you put into this course.</blockquote>
+                <figcaption class="testi-author"><div class="testi-avatar">H</div><div><div class="testi-name">Hawraa</div><div class="testi-role">1st cohort participant</div></div></figcaption>
+            </figure>
+            <figure class="testi-card">
+                <blockquote class="testi-text">I am grateful to have had the opportunity to be part of this first cohort through which I have learned a lot.</blockquote>
+                <figcaption class="testi-author"><div class="testi-avatar">S</div><div><div class="testi-name">Sundos</div><div class="testi-role">1st cohort participant</div></div></figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing / Register -->
+<section id="pricing" class="alt">
+    <div class="container">
+        <div class="sec-head reveal">
+            <span class="pill"><i class="fas fa-ticket"></i> Register</span>
+            <h2>Reserve your seat</h2>
+            <p>Register now and pay later: we email payment instructions, and your seat is confirmed once payment is received.</p>
+        </div>
+        <div class="form-card reg-split reveal" id="c3-register">
+            <div class="reg-info">
+                <div class="reg-price">
+                    <span class="amt">$49</span>
+                    <span class="note">One-time fee · 3rd cohort · Jan 4–15, 2027</span>
                 </div>
+                <h3>What's included</h3>
+                <ul class="incl">
+                    <li>10 live sessions, 30 hours with the instructor</li>
+                    <li>Hands-on coding in every session</li>
+                    <li>A capstone project on a real medical imaging problem</li>
+                    <li>Setup instructions sent before the first session</li>
+                    <li>A completion certificate</li>
+                </ul>
             </div>
-            <div class="testi-card">
-                <div class="testi-icon"><i class="fas fa-quote-left"></i></div>
-                <p class="testi-text">Thank you so much for your support and guidance throughout this bootcamp. I really enjoyed the experience and learned a lot from you. I truly appreciate the time and effort you spent helping us learn and improve our skills.</p>
-                <p class="testi-text">This bootcamp helped me learn more about AI in medical imaging and made me even more interested in this field. It also motivated me to continue learning and developing my skills.</p>
-                <div class="testi-author">
-                    <div class="testi-avatar">A</div>
-                    <div>
-                        <div class="testi-name">Aseel</div>
-                        <div class="testi-role">Second Cohort Participant</div>
-                    </div>
+            <form id="reg-form-cohort3" novalidate>
+                <input type="hidden" name="access_key" value="942bafcd-74c6-4652-9dc7-6d7dfec4245d">
+                <input type="hidden" name="subject" value="New AIxMED Registration · 3rd Cohort (Online, Jan 2027)">
+                <input type="hidden" name="from_name" value="AIxMED Course Registration">
+                <input type="hidden" name="Course" value="AIxMED · 3rd Cohort · Online · Jan 2027">
+                <input type="hidden" name="Referred by" id="c3-ref" value="Direct (no referral link)">
+                <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="frow">
+                    <div class="field"><label for="c3-first">First name</label><input id="c3-first" type="text" name="first_name" autocomplete="given-name" required></div>
+                    <div class="field"><label for="c3-last">Last name</label><input id="c3-last" type="text" name="last_name" autocomplete="family-name" required></div>
                 </div>
-            </div>
-            <div class="testi-card">
-                <div class="testi-icon"><i class="fas fa-quote-left"></i></div>
-                <p class="testi-text">I truly learned a lot from this course and really appreciate the effort you put into this course.</p>
-                <div class="testi-author">
-                    <div class="testi-avatar">H</div>
-                    <div>
-                        <div class="testi-name">Hawraa</div>
-                        <div class="testi-role">First Cohort Participant</div>
-                    </div>
+                <div class="field"><label for="c3-email">Email address</label><input id="c3-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="c3-email-hint" required><small id="c3-email-hint">Payment instructions and the session link go here.</small></div>
+                <div class="field"><label for="c3-phone">Phone number <span class="opt">(optional)</span></label><input id="c3-phone" type="tel" name="phone" autocomplete="tel" placeholder="+961 70 123 456" aria-describedby="c3-phone-hint"><small id="c3-phone-hint">Helps us reach you quickly about your seat.</small></div>
+                <button type="submit" class="btn btn-primary">Reserve my seat</button>
+                <div class="reg-msg" role="status" aria-live="polite"></div>
+                <div class="whats">
+                    <span>Questions?</span>
+                    <a href="https://wa.me/96171177395" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +961 71 177 395</a>
+                    <a href="mailto:head@mustaphaxai.com"><i class="fas fa-envelope"></i> head@mustaphaxai.com</a>
                 </div>
-            </div>
-            <div class="testi-card">
-                <div class="testi-icon"><i class="fas fa-quote-left"></i></div>
-                <p class="testi-text">I am grateful to have had the opportunity to be part of this first cohort through which I have learned a lot.</p>
-                <div class="testi-author">
-                    <div class="testi-avatar">S</div>
-                    <div>
-                        <div class="testi-name">Sundos</div>
-                        <div class="testi-role">First Cohort Participant</div>
-                    </div>
-                </div>
-            </div>
-            <div class="testi-card">
-                <div class="testi-icon"><i class="fas fa-quote-left"></i></div>
-                <p class="testi-text">We truly learned a lot throughout the sessions, and we really appreciate the time, guidance, and effort you put into making the series such a valuable experience for us.</p>
-                <div class="testi-author">
-                    <div class="testi-avatar">A</div>
-                    <div>
-                        <div class="testi-name">Abeer</div>
-                        <div class="testi-role">First Cohort Participant</div>
-                    </div>
-                </div>
-            </div>
+            </form>
         </div>
     </div>
 </section>
@@ -884,19 +1034,7 @@
             <h2>Frequently asked questions</h2>
         </div>
         <div class="faq-list">
-            <details class="faq-item reveal">
-                <summary>What do I gain from this course as an engineer?</summary>
-                <div class="faq-a">AI x Med teaches engineers core AI skills, using medicine as the application area. You'll learn the full machine learning workflow: classical ML, neural networks, CNNs, Transformers, and fine-tuning modern foundation models. Then you'll apply it all to one of AI's most demanding fields, medical imaging, where data is complex, labels are scarce and mistakes matter. Put simply, you learn how to build and train AI models that can do useful tasks, so you can apply the same skills in your own engineering domain, whether that's civil, mechanical, electrical, or anything else. You also open a door into healthcare, one of the fastest-growing areas for AI.</div>
-            </details>
-            <details class="faq-item reveal">
-                <summary>Why medical?</summary>
-                <div class="faq-a">AI is an applied science: you only really learn it by applying it to a real problem. So instead of learning it in the abstract, we apply it to one domain, medicine. That way you get both parts: the core AI skills and real medical applications. Everything you learn carries over to any other domain. On top of that, AI in medicine is a fast-growing and widening field, so it's a valuable bonus for your career.</div>
-            </details>
-            <details class="faq-item reveal">
-                <summary>What tools will I learn?</summary>
-                <div class="faq-a">NumPy, Pandas, scikit-learn, PyTorch, Hugging Face, NiBabel and pydicom.</div>
-            </details>
-            <details class="faq-item reveal">
+            <details class="faq-item reveal" open>
                 <summary>Do I need prior AI or machine learning experience?</summary>
                 <div class="faq-a">No. You only need to be comfortable coding in Python. We start from the fundamentals and build up to advanced medical-imaging models across the ten sessions.</div>
             </details>
@@ -906,7 +1044,11 @@
             </details>
             <details class="faq-item reveal">
                 <summary>When exactly does the bootcamp run?</summary>
-                <div class="faq-a">On weekdays from Monday, January 4 to Friday, January 15, 2027, from 6 PM to 9 PM Beirut time each day (a 3-hour session per day, 30 hours total).</div>
+                <div class="faq-a">On weekdays from Monday, January 4 to Friday, January 15, 2027, from 6 PM to 9 PM Beirut time (16:00 to 19:00 UTC) each day: a 3-hour session per day, 30 hours total.</div>
+            </details>
+            <details class="faq-item reveal">
+                <summary>How do I pay, and when is my seat confirmed?</summary>
+                <div class="faq-a">After you register, we email payment instructions. Your seat is confirmed once payment is received.</div>
             </details>
             <details class="faq-item reveal">
                 <summary>Is it online or in person?</summary>
@@ -917,20 +1059,39 @@
                 <div class="faq-a">A laptop and a stable internet connection. Setup instructions for Python and the tools we use are sent before the first session.</div>
             </details>
             <details class="faq-item reveal">
-                <summary>How do I pay, and when is my seat confirmed?</summary>
-                <div class="faq-a">After you register, we email payment instructions. Your seat is confirmed once payment is received.</div>
-            </details>
-            <details class="faq-item reveal">
                 <summary>Do I get a certificate?</summary>
                 <div class="faq-a">Yes. You receive a completion certificate at the end of the bootcamp.</div>
+            </details>
+            <details class="faq-item reveal">
+                <summary>What do I gain from this course as an engineer?</summary>
+                <div class="faq-a">AIxMED teaches engineers core AI skills, using medicine as the application area. You'll learn the full machine learning workflow: classical ML, neural networks, CNNs, Transformers, and fine-tuning modern foundation models. Then you'll apply it all to one of AI's most demanding fields, medical imaging, where data is complex, labels are scarce and mistakes matter. Put simply, you learn how to build and train AI models that can do useful tasks, so you can apply the same skills in your own engineering domain, whether that's civil, mechanical, electrical, or anything else. You also open a door into healthcare, one of the fastest-growing areas for AI.</div>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Why medical?</summary>
+                <div class="faq-a">AI is an applied science: you only really learn it by applying it to a real problem. So instead of learning it in the abstract, we apply it to one domain, medicine. That way you get both parts: the core AI skills and real medical applications. Everything you learn carries over to any other domain. On top of that, AI in medicine is a fast-growing and widening field, so it's a valuable bonus for your career.</div>
+            </details>
+            <details class="faq-item reveal">
+                <summary>What tools will I learn?</summary>
+                <div class="faq-a">NumPy, Pandas, scikit-learn, PyTorch, Hugging Face, NiBabel and pydicom.</div>
             </details>
             <details class="faq-item reveal">
                 <summary>Still have a question?</summary>
                 <div class="faq-a">Message us on WhatsApp at <a href="https://wa.me/96171177395" target="_blank" rel="noopener">+961 71 177 395</a> or email <a href="mailto:head@mustaphaxai.com">head@mustaphaxai.com</a> and we'll get back to you.</div>
             </details>
         </div>
+        <div class="final-cta reveal">
+            <h2>Ready to start on January 4?</h2>
+            <p>Ten live sessions, a capstone project and a certificate, for $49.</p>
+            <a href="#c3-register" class="btn btn-primary">Reserve your seat</a>
+        </div>
     </div>
 </section>
+
+<!-- Sticky mobile CTA -->
+<div class="sticky-cta" id="c3-sticky" aria-hidden="true">
+    <div><strong>$49</strong> · Jan 4–15, live online</div>
+    <a href="#c3-register" class="btn btn-primary" tabindex="-1">Reserve seat</a>
+</div>
 
 </div><!-- /panel-aixmed26cohort3 -->
 
@@ -938,6 +1099,7 @@
 <!-- TAB 1 · AIxMed26 · Summer Saturdays weekly series                   -->
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-aixmed26">
+<div class="past-banner" role="note">This cohort has ended.<a href="/aixmedcourse">See the current cohort, starting January 4, 2027 →</a></div>
 
 <!-- Hero -->
 <section class="hero">
@@ -1207,6 +1369,7 @@
 <!-- TAB 2 · AIxMed26Intensive · condensed bootcamp                      -->
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <div class="tab-panel" id="panel-aixmed26intensive">
+<div class="past-banner" role="note">This cohort has ended.<a href="/aixmedcourse">See the current cohort, starting January 4, 2027 →</a></div>
 
 <!-- Hero -->
 <section class="hero">
@@ -1643,8 +1806,19 @@ document.addEventListener('DOMContentLoaded', function () {
     if (form) {
         var btn = form.querySelector('button[type="submit"]');
         var msg = form.querySelector('.reg-msg');
+        form.addEventListener('input', function (e) {
+            if (e.target.checkValidity && e.target.checkValidity()) e.target.removeAttribute('aria-invalid');
+        });
         form.addEventListener('submit', async function (e) {
             e.preventDefault();
+            var invalid = Array.prototype.filter.call(form.querySelectorAll('input[required], input[type=email]'), function (el) { return !el.checkValidity(); });
+            form.querySelectorAll('[aria-invalid]').forEach(function (el) { el.removeAttribute('aria-invalid'); });
+            if (invalid.length) {
+                invalid.forEach(function (el) { el.setAttribute('aria-invalid', 'true'); });
+                if (msg) { msg.className = 'reg-msg err'; msg.textContent = 'Please fill in your first name, last name and a valid email address.'; }
+                invalid[0].focus();
+                return;
+            }
             if (btn) { btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting…'; }
             if (msg) { msg.innerHTML = ''; msg.className = 'reg-msg'; }
             try {
@@ -1662,7 +1836,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 var refKeep = refInput ? refInput.value : '';
                 form.reset();
                 if (refInput) refInput.value = refKeep;
-                if (msg) { msg.className = 'reg-msg ok'; msg.innerHTML = '<i class="fas fa-check-circle"></i> You\'re registered! We\'ll email you payment and venue details soon.'; }
+                if (msg) { msg.className = 'reg-msg ok'; msg.innerHTML = '<i class="fas fa-check-circle"></i> You\'re registered! Check your inbox: we\'ll email you payment instructions soon, and the session link before January 4.'; }
                 if (btn) { btn.innerHTML = 'Registered'; }
             } catch (err) {
                 var reason = (err && err.message) ? String(err.message) : 'Network error — please check your connection.';
@@ -1674,6 +1848,32 @@ document.addEventListener('DOMContentLoaded', function () {
                 if (btn) { btn.disabled = false; btn.innerHTML = 'Reserve my seat'; }
             }
         });
+    }
+    // Show the 6–9 PM Beirut session time in the visitor's own time zone.
+    try {
+        var lt = document.getElementById('c3-localtime');
+        var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        if (lt && tz && tz !== 'Asia/Beirut') {
+            var f = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' });
+            var a = f.format(new Date(Date.UTC(2027, 0, 4, 16))), b = f.format(new Date(Date.UTC(2027, 0, 4, 19)));
+            lt.textContent = a + '–' + b + ' your time';
+        }
+    } catch (e4) {}
+
+    // Mobile sticky CTA: visible after the hero, hidden while the form is on screen.
+    var sticky = document.getElementById('c3-sticky');
+    var hero = document.querySelector('#panel-aixmed26cohort3 .hero');
+    var regCard = document.getElementById('c3-register');
+    if (sticky && hero && regCard && 'IntersectionObserver' in window) {
+        var heroVisible = true, formVisible = false;
+        var update = function () {
+            var on = !heroVisible && !formVisible;
+            sticky.classList.toggle('on', on);
+            sticky.setAttribute('aria-hidden', on ? 'false' : 'true');
+            var a = sticky.querySelector('a'); if (a) a.tabIndex = on ? 0 : -1;
+        };
+        new IntersectionObserver(function (es) { heroVisible = es[0].isIntersecting; update(); }).observe(hero);
+        new IntersectionObserver(function (es) { formVisible = es[0].isIntersecting; update(); }).observe(regCard);
     }
 });
 </script>
