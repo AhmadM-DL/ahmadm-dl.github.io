@@ -534,8 +534,8 @@
     /* Warm paper, serif display type, real scans as figures.              */
     /* ══════════════════════════════════════════════════════════════════ */
     #panel-aixmed26cohort3 {
-        --paper:#f6f1e7; --paper-2:#efe7d8; --card:#fffdf8; --ink:#1e1b17; --body:#4b453d; --muted:#7b7367;
-        --rule:#ddd2bf; --accent:#b9532f; --accent-d:#9a4225; --accent-l:#f3dfd3; --moss:#3e5b45; --night:#15120f;
+        --paper:#fafaf8; --paper-2:#f2f1ee; --card:#ffffff; --ink:#1e1b17; --body:#4a4743; --muted:#75716a;
+        --rule:#e3e1dc; --accent:#b9532f; --accent-d:#9a4225; --accent-l:#f7e9e2; --moss:#3e5b45; --night:#15120f;
         --serif:'Fraunces', Georgia, 'Times New Roman', serif; --sans:'Inter', system-ui, sans-serif;
         --mono:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
         background:var(--paper); color:var(--body); font-family:var(--sans); font-size:1.0625rem; line-height:1.7;
@@ -569,8 +569,6 @@
     #panel-aixmed26cohort3 .hero-grid { display:grid; grid-template-columns:1.05fr 0.95fr; gap:4.5rem; align-items:center; }
     #panel-aixmed26cohort3 .hero h1 { font-size:clamp(2.9rem, 6.4vw, 5.2rem); font-weight:350; margin:1.1rem 0 1.5rem; }
     #panel-aixmed26cohort3 .hero h1 em { color:var(--accent); font-variation-settings:'SOFT' 100, 'opsz' 144; position:relative; white-space:nowrap; }
-    #panel-aixmed26cohort3 .scribble { position:absolute; left:-2%; bottom:-0.18em; width:104%; height:0.32em; overflow:visible; }
-    #panel-aixmed26cohort3 .scribble path { fill:none; stroke:var(--accent); stroke-width:3; stroke-linecap:round; opacity:0.55; }
     #panel-aixmed26cohort3 .when { display:flex; flex-wrap:wrap; margin:2rem 0 2.2rem; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
     #panel-aixmed26cohort3 .when div { padding:0.85rem 1.4rem 0.85rem 0; margin-right:1.4rem; border-right:1px solid var(--rule); }
     #panel-aixmed26cohort3 .when div:last-child { border-right:0; margin-right:0; }
@@ -586,8 +584,8 @@
     #panel-aixmed26cohort3 .compare { position:relative; aspect-ratio:1/1; --pos:50%; touch-action:pan-y; }
     #panel-aixmed26cohort3 .compare img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
     #panel-aixmed26cohort3 .compare .top { clip-path:inset(0 0 0 var(--pos)); }
-    #panel-aixmed26cohort3 .compare .handle { position:absolute; top:0; bottom:0; left:var(--pos); width:2px; margin-left:-1px; background:#f6f1e7; pointer-events:none; }
-    #panel-aixmed26cohort3 .compare .handle::after { content:"⟷"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:2.4rem; height:2.4rem; border-radius:50%; background:#f6f1e7; color:var(--ink); display:grid; place-items:center; font-size:1rem; box-shadow:0 4px 14px rgba(0,0,0,0.35); }
+    #panel-aixmed26cohort3 .compare .handle { position:absolute; top:0; bottom:0; left:var(--pos); width:2px; margin-left:-1px; background:#fafaf8; pointer-events:none; }
+    #panel-aixmed26cohort3 .compare .handle::after { content:"⟷"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:2.4rem; height:2.4rem; border-radius:50%; background:#fafaf8; color:var(--ink); display:grid; place-items:center; font-size:1rem; box-shadow:0 4px 14px rgba(0,0,0,0.35); }
     #panel-aixmed26cohort3 .compare input[type=range] { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize; }
     #panel-aixmed26cohort3 .compare input[type=range]:focus-visible + .handle::after { outline:2.5px solid var(--accent); outline-offset:2px; }
     #panel-aixmed26cohort3 .compare .tag { position:absolute; bottom:0.8rem; font-family:var(--mono); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:#e9e1d3; background:rgba(21,18,15,0.7); padding:0.25rem 0.55rem; border-radius:3px; pointer-events:none; }
@@ -704,9 +702,9 @@
     #panel-aixmed26cohort3 .faq-a a { color:var(--accent); font-weight:600; }
 
     /* closing */
-    #panel-aixmed26cohort3 .closing { background:var(--night); color:#cfc5b4; padding:6rem 0; }
+    #panel-aixmed26cohort3 .closing { background:var(--night); color:#d6d3cd; padding:6rem 0; }
     #panel-aixmed26cohort3 .closing-grid { display:grid; grid-template-columns:1.3fr 0.7fr; gap:4rem; align-items:center; }
-    #panel-aixmed26cohort3 .closing h2 { color:#f6f1e7; margin:0.9rem 0 1rem; }
+    #panel-aixmed26cohort3 .closing h2 { color:#fafaf8; margin:0.9rem 0 1rem; }
     #panel-aixmed26cohort3 .closing .kicker { color:#e59a77; }
     #panel-aixmed26cohort3 .closing p { margin-bottom:2rem; max-width:32rem; }
     #panel-aixmed26cohort3 .closing .frame { box-shadow:none; border:1px solid #2b2621; }
@@ -741,8 +739,8 @@
     @media (max-width:520px) { #panel-aixmed26cohort3 .numbers strong { font-size:2.6rem; } #panel-aixmed26cohort3 .numbers-grid div { flex-direction:column; gap:0.3rem; } }
 
     /* shared chrome while this panel is active */
-    body:has(#panel-aixmed26cohort3.active) { background:#f6f1e7; }
-    body:has(#panel-aixmed26cohort3.active) nav { background:rgba(246,241,231,0.92); border-bottom-color:#ddd2bf; }
+    body:has(#panel-aixmed26cohort3.active) { background:#fafaf8; }
+    body:has(#panel-aixmed26cohort3.active) nav { background:rgba(250,250,248,0.92); border-bottom-color:#e3e1dc; }
     body:has(#panel-aixmed26cohort3.active) .nav-brand { color:#b9532f; font-family:'Fraunces', Georgia, serif; font-weight:500; font-size:1.25rem; }
     body:has(#panel-aixmed26cohort3.active) .nav-brand span { color:#1e1b17; }
     body:has(#panel-aixmed26cohort3.active) footer { background:#15120f; }
@@ -817,7 +815,7 @@
     <div class="container hero-grid">
         <div class="reveal">
             <span class="kicker">AIxMED · 3rd cohort · Live online</span>
-            <h1>Learn AI <em>by building it<svg class="scribble" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 45 3, 95 12, 150 7 S 245 3, 297 8"/></svg></em></h1>
+            <h1>Learn AI <em>by building it</em></h1>
             <p class="lede">A two-week, live bootcamp for engineers. You go from your first classifier to Vision Transformers, foundation models and diffusion, and you practise every idea on real medical images.</p>
             <dl class="when">
                 <div><dt>Dates</dt><dd>Jan 4–15, 2027</dd></div>
