@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AIxMED – AI in Medical Imaging for Engineers</title>
-    <meta name="description" content="AIxMED: a hands-on, live online bootcamp in AI for medical imaging, built for engineers. 3rd cohort runs January 4–15, 2027, weekdays 6–9 PM Beirut time. $49, with a completion certificate.">
+    <title>AIxMED – Learn AI by building it, on real medical images</title>
+    <meta name="description" content="AIxMED is a hands-on AI bootcamp for engineers: ten live sessions from classical ML and neural networks to Vision Transformers, foundation models and diffusion, practised on real medical images. 3rd cohort: January 4–15, 2027, online, $49.">
     <meta name="author" content="Ahmad Mustapha">
     <link rel="canonical" href="https://mustaphaxai.com/aixmedcourse">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mustaphaxai.com/aixmedcourse">
-    <meta property="og:title" content="AIxMED – AI in Medical Imaging for Engineers">
-    <meta property="og:description" content="Ten live sessions taking engineers from classical ML to UNets, Transformers, BioMedCLIP and RAD-DINO on real medical images. 3rd cohort: January 4–15, 2027, online, $49.">
+    <meta property="og:title" content="AIxMED – Learn AI by building it, on real medical images">
+    <meta property="og:description" content="Ten live sessions taking engineers from SVMs and neural networks to Vision Transformers, CLIP, RAD-DINO, U-Net and diffusion, practised on real X-ray, CT and MRI data. January 4–15, 2027, online, $49.">
     <meta property="og:image" content="https://mustaphaxai.com/aixmedcourse/img/og.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="AIxMED: AI in medical imaging for engineers. 3rd cohort, January 4–15, 2027, $49.">
+    <meta property="og:image:alt" content="AIxMED: learn AI by building it, on real medical images. 3rd cohort, January 4–15, 2027, $49.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="../resources/favicon.png">
 
@@ -715,6 +715,31 @@
 
     #panel-aixmed26cohort3 .sticky-cta { display:none; }
 
+    /* numbers strip, curriculum parts, toolkit */
+    #panel-aixmed26cohort3 .numbers { border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); background:var(--paper); }
+    #panel-aixmed26cohort3 .numbers-grid { display:grid; grid-template-columns:repeat(4, 1fr); }
+    #panel-aixmed26cohort3 .numbers-grid div { padding:1.8rem 0 1.8rem 1.5rem; border-left:1px solid var(--rule); display:flex; align-items:baseline; gap:0.8rem; }
+    #panel-aixmed26cohort3 .numbers-grid div:first-child { border-left:0; padding-left:0; }
+    #panel-aixmed26cohort3 .numbers strong { font-family:var(--serif); font-weight:300; font-size:3.4rem; line-height:1; color:var(--ink); font-variation-settings:'SOFT' 100, 'opsz' 144; }
+    #panel-aixmed26cohort3 .numbers span { font-family:var(--mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+    #panel-aixmed26cohort3 .part { font-size:1.6rem; margin:2.8rem 0 0.4rem; }
+    #panel-aixmed26cohort3 .part:first-child { margin-top:0; }
+    #panel-aixmed26cohort3 .part span { display:block; font-family:var(--mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); margin-bottom:0.35rem; }
+    #panel-aixmed26cohort3 .stage .concepts { color:var(--body); }
+    #panel-aixmed26cohort3 .stage-n { font-size:1.9rem; }
+    #panel-aixmed26cohort3 .muted { color:var(--muted); font-size:0.98rem; margin-top:1rem; }
+    #panel-aixmed26cohort3 .kit { display:grid; grid-template-columns:1fr 1.3fr 1fr; gap:3rem; }
+    #panel-aixmed26cohort3 .kit > div { border-top:2px solid var(--ink); padding-top:1.1rem; }
+    #panel-aixmed26cohort3 .kit h3 { margin-bottom:0.7rem; }
+    #panel-aixmed26cohort3 .kit p { margin:0; }
+    @media (max-width:960px) {
+        #panel-aixmed26cohort3 .kit { grid-template-columns:1fr; gap:2rem; }
+        #panel-aixmed26cohort3 .numbers-grid { grid-template-columns:1fr 1fr; }
+        #panel-aixmed26cohort3 .numbers-grid div:nth-child(3) { border-left:0; padding-left:0; }
+        #panel-aixmed26cohort3 .numbers-grid div:nth-child(n+3) { border-top:1px solid var(--rule); }
+    }
+    @media (max-width:520px) { #panel-aixmed26cohort3 .numbers strong { font-size:2.6rem; } #panel-aixmed26cohort3 .numbers-grid div { flex-direction:column; gap:0.3rem; } }
+
     /* shared chrome while this panel is active */
     body:has(#panel-aixmed26cohort3.active) { background:#f6f1e7; }
     body:has(#panel-aixmed26cohort3.active) nav { background:rgba(246,241,231,0.92); border-bottom-color:#ddd2bf; }
@@ -792,8 +817,8 @@
     <div class="container hero-grid">
         <div class="reveal">
             <span class="kicker">AIxMED · 3rd cohort · Live online</span>
-            <h1>AI in medical imaging, <em>for engineers<svg class="scribble" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 45 3, 95 12, 150 7 S 245 3, 297 8"/></svg></em></h1>
-            <p class="lede">Two weeks of live, hands-on sessions. You write the code, on real X-rays, CT and MRI scans, from a first classifier to the models behind today's medical AI.</p>
+            <h1>Learn AI <em>by building it<svg class="scribble" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 45 3, 95 12, 150 7 S 245 3, 297 8"/></svg></em></h1>
+            <p class="lede">A two-week, live bootcamp for engineers. You go from your first classifier to Vision Transformers, foundation models and diffusion, and you practise every idea on real medical images.</p>
             <dl class="when">
                 <div><dt>Dates</dt><dd>Jan 4–15, 2027</dd></div>
                 <div><dt>Time</dt><dd>Weekdays, 6–9 PM Beirut</dd></div>
@@ -801,43 +826,53 @@
             </dl>
             <div class="hero-cta">
                 <a href="#c3-register" class="btn btn-primary">Reserve your seat</a>
-                <a href="#curriculum" class="link-arrow">See what you'll build →</a>
+                <a href="#curriculum" class="link-arrow">See the ten sessions →</a>
             </div>
         </div>
         <figure class="fig reveal">
             <div class="frame compare" id="c3-compare">
                 <img src="/aixmedcourse/img/ct-spleen.jpg" alt="An axial CT slice of the upper abdomen" width="720" height="720">
                 <img class="top" src="/aixmedcourse/img/ct-spleen-mask.jpg" alt="The same CT slice with the spleen outlined in orange" width="720" height="720">
-                <input type="range" min="0" max="100" value="50" aria-label="Slide to compare the raw scan with the outlined spleen">
+                <input type="range" min="0" max="100" value="50" aria-label="Slide to compare the input scan with the segmentation target">
                 <span class="handle" aria-hidden="true"></span>
-                <span class="tag tag-l" aria-hidden="true">Scan</span>
-                <span class="tag tag-r" aria-hidden="true">Spleen outlined</span>
+                <span class="tag tag-l" aria-hidden="true">Input</span>
+                <span class="tag tag-r" aria-hidden="true">Target mask</span>
             </div>
-            <figcaption><b>Fig. 1</b>A real abdominal CT slice. Drag across it to reveal the spleen, outlined by expert annotators. In stage 4 you train a UNet to draw that outline itself.</figcaption>
+            <figcaption><b>Fig. 1</b>Segmentation, one of the core ML tasks you'll practise. Drag to compare a real CT slice with its expert outline. In session 9 you train a U‑Net to produce it.</figcaption>
         </figure>
     </div>
 </section>
 
-<!-- Real data -->
+<!-- Numbers -->
+<div class="numbers">
+    <div class="container numbers-grid">
+        <div class="reveal"><strong>10</strong><span>live sessions</span></div>
+        <div class="reveal"><strong>12</strong><span>datasets</span></div>
+        <div class="reveal"><strong>7</strong><span>model families</span></div>
+        <div class="reveal"><strong>4</strong><span>imaging modalities</span></div>
+    </div>
+</div>
+
+<!-- Why medical data -->
 <section id="data" class="alt">
     <div class="container">
         <div class="sec-intro reveal">
-            <span class="kicker">Real data from day one</span>
-            <h2>You learn on the images clinicians read</h2>
-            <p>Medical images are hard: 3D volumes, odd file formats, scarce labels. That's why they're a great place to learn AI properly. These are the kinds of scans you'll load, process and model.</p>
+            <span class="kicker">Why medical data</span>
+            <h2>AI is the skill. Medicine is the lab.</h2>
+            <p>This is an AI course. We just refuse to teach it on toy datasets. Medical images are a demanding testbed: scarce labels, imbalanced classes, 3D volumes and odd file formats. Learn to make models work here, and the same skills carry over to any field you work in.</p>
         </div>
         <div class="data-grid">
             <figure class="fig reveal">
                 <div class="frame"><img src="/aixmedcourse/img/cxr.jpg" alt="A frontal chest X-ray" width="620" height="620" loading="lazy"></div>
-                <figcaption><b>X-ray</b>A frontal chest radiograph. You'll train networks to classify images like this one.<span class="fmt">Format in practice: DICOM, read with pydicom</span></figcaption>
+                <figcaption><b>Classification</b>Is something wrong in this chest X-ray? You'll answer with CNNs, Vision Transformers and BioMedCLIP, and measure them with precision, recall and AUROC.</figcaption>
             </figure>
             <figure class="fig reveal">
                 <div class="frame"><img src="/aixmedcourse/img/ct-spleen-mask.jpg" alt="An abdominal CT slice with the spleen outlined" width="720" height="720" loading="lazy"></div>
-                <figcaption><b>CT</b>One slice of a 3D abdominal scan, spleen outlined by experts: the kind of target a segmentation model learns.<span class="fmt">NIfTI volume, read with NiBabel</span></figcaption>
+                <figcaption><b>Segmentation</b>Which pixels belong to the spleen? An encoder–decoder with skip connections, trained with an overlap-based loss and scored with Dice.</figcaption>
             </figure>
             <figure class="fig reveal">
                 <div class="frame"><img src="/aixmedcourse/img/mri-brain.jpg" alt="A FLAIR brain MRI slice with a bright tumour region" width="720" height="720" loading="lazy"></div>
-                <figcaption><b>MRI</b>A FLAIR brain scan. The bright patch is a glioma, a type of brain tumour.<span class="fmt">NIfTI, four MRI sequences per patient</span></figcaption>
+                <figcaption><b>Real-world data</b>A 3D brain MRI stored as NIfTI. Before any model, you learn to load, slice and normalise volumes like this one.</figcaption>
             </figure>
         </div>
     </div>
@@ -848,24 +883,61 @@
     <div class="container curr">
         <div class="sec-intro reveal">
             <span class="kicker">Curriculum</span>
-            <h2>Seven stages, one capstone</h2>
-            <p>Each stage builds on the last. No prior machine learning needed: if you can write Python, you can follow every step.</p>
+            <h2>Ten sessions, from first principles to foundation models</h2>
+            <p>The core ideas of machine learning, built step by step. Each concept comes with a hands-on notebook on real medical data, and the bootcamp closes with a capstone project.</p>
+            <p class="muted">No prior machine learning needed. If you can write Python, you can follow every step.</p>
         </div>
-        <ol class="stages">
-            <li class="stage reveal"><span class="stage-n">1</span><div><h3>Classical ML &amp; SVMs</h3><p>The full machine learning cycle: framing a problem, preparing data, training, evaluating, iterating.</p><div class="build">a classifier on real data with scikit-learn</div></div></li>
-            <li class="stage reveal"><span class="stage-n">2</span><div><h3>Neural networks</h3><p>Perceptrons, backpropagation, activations and training dynamics, from the ground up.</p><div class="build">your first network in PyTorch</div></div></li>
-            <li class="stage reveal"><span class="stage-n">3</span><div><h3>CNNs &amp; medical images</h3><p>Convolutional networks, and how X-ray, CT, MRI and ultrasound data differ and are prepared.</p><div class="build">an image classifier on real scans</div></div></li>
-            <li class="stage reveal"><span class="stage-n">4</span><div><h3>UNets &amp; segmentation</h3><p>Encoder–decoder networks, the standard for outlining organs and lesions.</p><div class="build">a UNet that outlines structures in scans</div></div></li>
-            <li class="stage reveal"><span class="stage-n">5</span><div><h3>Transformers</h3><p>Attention and Vision Transformers, and why global context matters in imaging.</p><div class="build">a Vision Transformer with Hugging Face</div></div></li>
-            <li class="stage reveal"><span class="stage-n">6</span><div><h3>Vision–language alignment</h3><p>Models trained on image–text pairs that recognise images from a written description.</p><div class="build">zero-shot classification with BioMedCLIP</div></div></li>
-            <li class="stage reveal"><span class="stage-n">7</span><div><h3>Self-supervised learning</h3><p>Learning from unlabelled scans, the way modern medical foundation models are trained.</p><div class="build">a model on RAD-DINO features</div></div></li>
-            <li class="stage stage--cap reveal"><span class="stage-n" aria-hidden="true">✦</span><div><h3>Capstone project</h3><p>Take a real medical imaging problem from raw data to a working model, using everything above.</p><div class="build">NumPy, Pandas, scikit-learn, PyTorch, Hugging Face, NiBabel, pydicom</div></div></li>
-        </ol>
+        <div>
+            <h3 class="part reveal"><span>Part I</span> Machine learning foundations</h3>
+            <ol class="stages">
+                <li class="stage reveal"><span class="stage-n">01</span><div><h3>The ML cycle &amp; SVMs</h3><p class="concepts">Scoping, data, modelling, deployment; maximum-margin classification</p></div></li>
+                <li class="stage reveal"><span class="stage-n">02</span><div><h3>Neural networks</h3><p class="concepts">Layers and activations, loss functions, backpropagation, gradient descent</p></div></li>
+                <li class="stage reveal"><span class="stage-n">03</span><div><h3>Things you have to know</h3><p class="concepts">Generalisation vs memorisation, overfitting and regularisation, class imbalance</p></div></li>
+            </ol>
+            <h3 class="part reveal"><span>Part II</span> Deep learning architectures</h3>
+            <ol class="stages" start="4">
+                <li class="stage reveal"><span class="stage-n">04</span><div><h3>Convolutional neural networks</h3><p class="concepts">Convolution, pooling, hierarchical feature learning</p></div></li>
+                <li class="stage reveal"><span class="stage-n">05</span><div><h3>Vision Transformers</h3><p class="concepts">Patch embeddings, self-attention, transfer learning</p></div></li>
+            </ol>
+            <h3 class="part reveal"><span>Part III</span> Tasks &amp; foundation models</h3>
+            <ol class="stages" start="6">
+                <li class="stage reveal"><span class="stage-n">06</span><div><h3>ML tasks &amp; imaging modalities</h3><p class="concepts">Classification, regression, segmentation, detection; X-ray, CT, MRI, ultrasound; DICOM and NIfTI</p></div></li>
+                <li class="stage reveal"><span class="stage-n">07</span><div><h3>CLIP &amp; BioMedCLIP</h3><p class="concepts">Language–image alignment through contrastive pretraining</p></div></li>
+                <li class="stage reveal"><span class="stage-n">08</span><div><h3>RAD-DINO &amp; AUC-ROC</h3><p class="concepts">Self-supervised learning; threshold-free evaluation with ROC curves</p></div></li>
+                <li class="stage reveal"><span class="stage-n">09</span><div><h3>U-Net &amp; segmentation</h3><p class="concepts">Encoder–decoder architectures, skip connections, overlap-based losses</p></div></li>
+                <li class="stage reveal"><span class="stage-n">10</span><div><h3>Generative imaging</h3><p class="concepts">Diffusion models and synthetic medical data</p></div></li>
+            </ol>
+            <div class="stage stage--cap reveal"><span class="stage-n" aria-hidden="true">✦</span><div><h3>Capstone project</h3><p>Train a family of CNNs or Transformers and compare them on a medical imaging dataset of your choice.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Takeaways -->
+<section id="skills" class="alt">
+    <div class="container">
+        <div class="sec-intro reveal">
+            <span class="kicker">What you leave with</span>
+            <h2>A working AI toolkit, not just theory</h2>
+        </div>
+        <div class="kit reveal">
+            <div>
+                <h3>Models</h3>
+                <p>SVMs, MLPs, CNNs, U-Net, Vision Transformers, BioMedCLIP, RAD-DINO, diffusion models</p>
+            </div>
+            <div>
+                <h3>Methods &amp; metrics</h3>
+                <p>Data splitting, cross-validation, hyperparameter tuning, regularisation, class balancing, transfer learning. Accuracy, precision, recall, F1, AUROC, MSE / MAE, Dice</p>
+            </div>
+            <div>
+                <h3>Tools</h3>
+                <p>scikit-learn, NumPy, Pandas, PyTorch, Hugging Face Transformers &amp; Datasets, pydicom, NiBabel</p>
+            </div>
+        </div>
     </div>
 </section>
 
 <!-- Schedule -->
-<section id="schedule" class="alt">
+<section id="schedule">
     <div class="container sched">
         <div class="reveal">
             <span class="kicker">Schedule</span>
@@ -890,11 +962,11 @@
 </section>
 
 <!-- Who -->
-<section id="who">
+<section id="who" class="alt">
     <div class="container">
         <div class="sec-intro reveal">
             <span class="kicker">Who it's for</span>
-            <h2>Built for engineers who can already code</h2>
+            <h2>For engineers who want to learn AI properly</h2>
         </div>
         <div class="fit reveal">
             <div>
@@ -902,15 +974,15 @@
                 <ul>
                     <li>are comfortable in Python: variables, functions, loops and libraries</li>
                     <li>are an engineer of any kind: software, biomedical, electrical, mechanical, civil</li>
-                    <li>want to build and train models yourself, not just use them</li>
-                    <li>have no machine learning background yet: we start from the fundamentals</li>
+                    <li>want to understand and train models yourself, not just call an API</li>
+                    <li>have no machine learning or medical background yet: we cover both from the start</li>
                 </ul>
             </div>
             <div class="no">
                 <h3>Probably not if you…</h3>
                 <ul>
                     <li>have never programmed in Python; this isn't a beginner programming course</li>
-                    <li>want a no-code overview of AI in healthcare</li>
+                    <li>want a no-code overview of AI</li>
                 </ul>
             </div>
         </div>
@@ -918,7 +990,7 @@
 </section>
 
 <!-- Instructor -->
-<section id="instructor" class="alt">
+<section id="instructor">
     <div class="container inst">
         <figure class="polaroid reveal">
             <img src="/aixmedcourse/img/ahmad.jpg" alt="Portrait of Ahmad Mustapha" width="640" height="853" loading="lazy">
@@ -927,7 +999,7 @@
         <div class="note reveal">
             <span class="kicker">Your instructor</span>
             <p>I'm a doctoral researcher at the American University of Beirut, working on self-supervised learning, representation learning and bias in medical AI.</p>
-            <p>I built AIxMED to make this field accessible to engineers. We don't stay in theory: every session, you open real scans and write the code yourself.</p>
+            <p>I built AIxMED to teach engineers AI from the fundamentals up. We practise every idea on real medical data, because a model that works there is a model you truly understand.</p>
             <div class="sig"><strong>Ahmad Mustapha</strong><span>Doctoral Researcher · American University of Beirut</span></div>
             <div class="links">
                 <a class="link-arrow" href="https://scholar.google.com/citations?user=Z4uwRzcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
@@ -939,7 +1011,7 @@
 </section>
 
 <!-- Testimonials -->
-<section id="testimonials">
+<section id="testimonials" class="alt">
     <div class="container">
         <div class="sec-intro reveal">
             <span class="kicker">From past cohorts</span>
@@ -959,7 +1031,7 @@
 </section>
 
 <!-- Register -->
-<section id="pricing" class="alt">
+<section id="pricing">
     <div class="container reg">
         <div class="reveal">
             <span class="kicker">Register</span>
@@ -968,10 +1040,10 @@
             <p class="price-note">One-time fee for the 3rd cohort, January 4–15, 2027.</p>
             <ul class="incl">
                 <li>10 live sessions, 30 hours with the instructor</li>
-                <li>Hands-on coding in every session</li>
-                <li>A capstone project on a real medical imaging problem</li>
+                <li>A hands-on notebook for every concept, on real medical data</li>
+                <li>A capstone project comparing your own CNNs or Transformers</li>
                 <li>Setup instructions before the first session</li>
-                <li>A completion certificate</li>
+                <li>A certificate of participation with a summary of the bootcamp</li>
             </ul>
             <p class="paynote">Register now, pay later: we email payment instructions, and your seat is confirmed once payment is received.</p>
         </div>
@@ -999,7 +1071,7 @@
 </section>
 
 <!-- FAQ -->
-<section id="faq">
+<section id="faq" class="alt">
     <div class="container faq">
         <div class="sec-intro reveal">
             <span class="kicker">FAQ</span>
@@ -1008,8 +1080,16 @@
         </div>
         <div class="faq-list">
             <details class="faq-item reveal" open>
+                <summary>Is this an AI course or a medical course?</summary>
+                <div class="faq-a">An AI course. You learn the core of machine learning and deep learning: classical ML, neural networks, CNNs, Transformers, self-supervised and language-aligned foundation models, and diffusion. Medical imaging is where you practise it, because it's one of the most demanding places to apply AI. Everything you learn carries over to any other domain.</div>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Do I need a medical background?</summary>
+                <div class="faq-a">No. Session 6 covers what you need: the imaging modalities (X-ray, CT, MRI, ultrasound), the file formats (DICOM and NIfTI), and the core tasks of classification, regression, segmentation and detection.</div>
+            </details>
+            <details class="faq-item reveal">
                 <summary>Do I need prior AI or machine learning experience?</summary>
-                <div class="faq-a">No. You only need to be comfortable coding in Python. We start from the fundamentals and build up to advanced medical-imaging models across the ten sessions.</div>
+                <div class="faq-a">No. You only need to be comfortable coding in Python. We start from the fundamentals and build up session by session.</div>
             </details>
             <details class="faq-item reveal">
                 <summary>What level of Python is expected?</summary>
@@ -1033,19 +1113,11 @@
             </details>
             <details class="faq-item reveal">
                 <summary>Do I get a certificate?</summary>
-                <div class="faq-a">Yes. You receive a completion certificate at the end of the bootcamp.</div>
+                <div class="faq-a">Yes. You receive a certificate of participation, with a one-page summary of the sessions, models, methods and tools the bootcamp covered.</div>
             </details>
             <details class="faq-item reveal">
                 <summary>What do I gain from this course as an engineer?</summary>
-                <div class="faq-a">AIxMED teaches engineers core AI skills, using medicine as the application area. You'll learn the full machine learning workflow: classical ML, neural networks, CNNs, Transformers, and fine-tuning modern foundation models. Then you'll apply it all to one of AI's most demanding fields, medical imaging, where data is complex, labels are scarce and mistakes matter. Put simply, you learn how to build and train AI models that can do useful tasks, so you can apply the same skills in your own engineering domain, whether that's civil, mechanical, electrical, or anything else. You also open a door into healthcare, one of the fastest-growing areas for AI.</div>
-            </details>
-            <details class="faq-item reveal">
-                <summary>Why medical?</summary>
-                <div class="faq-a">AI is an applied science: you only really learn it by applying it to a real problem. So instead of learning it in the abstract, we apply it to one domain, medicine. That way you get both parts: the core AI skills and real medical applications. Everything you learn carries over to any other domain. On top of that, AI in medicine is a fast-growing and widening field, so it's a valuable bonus for your career.</div>
-            </details>
-            <details class="faq-item reveal">
-                <summary>What tools will I learn?</summary>
-                <div class="faq-a">NumPy, Pandas, scikit-learn, PyTorch, Hugging Face, NiBabel and pydicom.</div>
+                <div class="faq-a">You learn how to build, train and evaluate AI models that do useful tasks, so you can apply the same skills in your own engineering domain, whether that's software, civil, mechanical, electrical, or anything else. And because you practise on medical data, you also open a door into healthcare, one of the fastest-growing areas for AI.</div>
             </details>
         </div>
     </div>
@@ -1056,7 +1128,7 @@
     <div class="container closing-grid">
         <div class="reveal">
             <span class="kicker">Starts Monday, January 4</span>
-            <h2>Two weeks from now, you could be training models on real scans.</h2>
+            <h2>Two weeks from now, you could be training and comparing your own models.</h2>
             <p>Ten live sessions, a capstone project and a certificate, for $49.</p>
             <a href="#c3-register" class="btn btn-primary">Reserve your seat</a>
         </div>
